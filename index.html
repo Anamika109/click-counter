@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title> JS-Pactice</title>
+    </head>
+    <body>
+        <button onclick="changeAge()">Change your age</button>
+        <button onclick="changeName()">Change your name</button>
+        <h1 id="test">This is practice</h1>
+        <h2 id="whatever">Age</h2>
+        <!-- <button onclick="alert(`hello`)">Click here!</button> -->
+        <h1 id="num" class="number">0</h1>
+        <button onclick="increase()">increase</button>
+        <button onclick="decrease()">decrease</button>
+        <button onclick="reset()">reset</button>
+        <script>
+            let counter = 0;
+            function increase() {
+                counter = counter + 1;
+                document.getElementById("num").innerHTML= counter;
+            }
+            function decrease() {
+                counter = counter - 1;
+                document.getElementById("num").innerHTML= counter;
+            }
+            function reset() {
+                counter = 0;
+                document.getElementById("num").innerHTML= counter;
+            }
+            function changeName() {
+                let name = prompt("What is your name?") ;
+                document.getElementById("test").innerHTML= name;
+                
+            }
+
+            function changeAge() {
+                let age = prompt("How old are you?");
+                document.getElementById("whatever").innerHTML= age;
+            }
+            
+
+            // let name = prompt("What is your name?")
+            // let age = Number(prompt("How old are you?"))
+            // let birthday = prompt("When is your birthday?")
+            // alert(`You will be ${age + 2} in 2 years`)
+            // alert("Hi "+name+"!"+" You are "+age+" years old and on "+birthday+" will be a year older!")
+            // alert(`Hi ${name} ! You are ${age} years old and on ${birthday} will be a year older!`)
+        </script>
+    </body>
+</html>
